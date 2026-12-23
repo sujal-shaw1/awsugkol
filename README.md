@@ -23,4 +23,4 @@ Open `index.html` in a browser, or serve the folder with any static file server.
 
 ## Maintainer
 
-[Sujal Shaw](https://github.com/sujal-shaw1), organizer, AWS User Group Kolkata
+[Sujal Shaw](https://github.com/sujal-shaw1), Event organizer, AWS User Group Kolkata
